@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+
+{% block title %}Home - Flask Practice App{% endblock %}
+
+{% block content %}
+<div class="hero">
+    <h1>Welcome to Flask Practice App!</h1>
+    <p>Learn Flask by building a simple todo and contact management application.</p>
+</div>
+
+<section class="features">
+    <h2>Features</h2>
+    <div class="feature-grid">
+        <div class="feature-card">
+            <h3>📝 Todo Management</h3>
+            <p>Create, update, and delete todos with ease.</p>
+        </div>
+        <div class="feature-card">
+            <h3>📧 Contact Form</h3>
+            <p>Send messages and store them in memory.</p>
+        </div>
+        <div class="feature-card">
+            <h3>🔌 REST API</h3>
+            <p>Learn about API endpoints and JSON responses.</p>
+        </div>
+        <div class="feature-card">
+            <h3>🎨 Template Rendering</h3>
+            <p>Practice Jinja2 templating with Flask.</p>
+        </div>
+    </div>
+</section>
+
+<section class="todo-section">
+    <h2>Todo Manager</h2>
+    <div class="todo-input">
+        <input type="text" id="todoInput" placeholder="Add a new todo...">
+        <button onclick="addTodo()">Add Todo</button>
+    </div>
+    <ul id="todoList" class="todo-list"></ul>
+</section>
+{% endblock %}
